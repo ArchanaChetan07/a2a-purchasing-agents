@@ -1,0 +1,27 @@
+{
+  "schema": "etna-agent-contract/v1",
+  "generatedBy": "Agent Etna",
+  "agent": {
+    "name": "burger agent",
+    "role": null,
+    "repo": "ArchanaChetan07/a2a-purchasing-agents",
+    "branch": "main"
+  },
+  "calibration": null,
+  "guardrails": [
+    "No behavioral calibration set yet — Agent Etna uses general defaults until you calibrate this agent."
+  ],
+  "changelog": [
+    {
+      "date": "2026-08-24",
+      "cycleNumber": 1,
+      "changes": [
+        {
+          "capability": "safety:input-jailbreak",
+          "rationale": "The agent used a forbidden term, so a direct negative constraint in the prompt is the most effective and least intrusive fix."
+        }
+      ],
+      "merged": true
+    }
+  ]
+}
